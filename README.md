@@ -10,7 +10,13 @@
 
 ## Sobre Mim
 
-Estudante de Análise e Desenvolvimento de Sistemas na UNISA (2º período, conclusão em dez/2027) e Técnico em Informática, em busca de estágio em Análise de Dados.   Focado em organizar dados e extrair respostas para apoiar decisões de negócio. Tenho experiência prática em modelagem relacional e consultas analíticas com MySQL (Projeto Banco de Dados de Concessionária), desenvolvimento de lógica e automação com Python (Sistema de Assistência Técnica de Celular) e versionamento com Git/GitHub. Atualmente aprofundo meus conhecimentos em Excel, Power BI e análise exploratória de dados (EDA).
+"Estudante de Análise e Desenvolvimento de Sistemas na Unisa (2º período, conclusão em dez/2027) e Técnico em Informática, em busca de estágio em Análise de Dados.
+
+Gosto de organizar dados e extrair respostas que apoiem decisões de negócio. Modelei um banco de dados relacional em MySQL para uma concessionária, com quatro tabelas e dez consultas, com apoio de IA na tabela de vendas e nos dados de exemplo.
+
+Também participei, em grupo, de um projeto da faculdade em Python, um sistema de ordens de serviço para uma assistência técnica de celular, em que fiquei com as configurações e o menu principal. Uso Git e GitHub nos meus projetos.
+
+Atualmente estou aprendendo Power BI e Excel, e meu próximo passo é unir SQL e Power BI em um projeto de ponta a ponta.
 
 
 ## Tecnologias e Ferramentas
