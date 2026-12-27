@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Análise+de+Dados+%7C+Python+%7C+MySQL+%7C+Excel+%7C+Power+BI;Transformando+dados+em+decisões+claras;Em+busca+do+primeiro+estágio+em+dados" alt="Animação de texto" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Analise+de+Dados+%7C+Python+%7C+MySQL+%7C+Excel+%7C+Power+BI;Transformando+dados+em+decisoes+claras;Em+busca+do+primeiro+estagio+em+dados" alt="Animação de texto" />
 </p>
 
 ## Sobre Mim
@@ -24,9 +24,9 @@ Atualmente estou aprendendo Power BI e Excel, e meu próximo passo é unir SQL e
 
 **Análise e Visualização** (Power BI em andamento)
 
-<img src="https://cdn.simpleicons.org/microsoftexcel/217346" height="48" alt="Excel" />
+<img src="imagens/excel.png" height="48" alt="Excel" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/powerbi/F2C811" height="48" alt="Power BI" />
+<img src="imagens/powerbi.png" height="48" alt="Power BI" />
 
 **Ferramentas de Desenvolvimento**
 
