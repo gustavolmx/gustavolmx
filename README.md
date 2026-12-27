@@ -24,9 +24,7 @@ Atualmente estou aprendendo Power BI e Excel, e meu próximo passo é unir SQL e
 
 **Análise e Visualização** (Power BI em andamento)
 
-<img src="excel.png" height="48" alt="Excel" />
-&nbsp;&nbsp;
-<img src="power-bi.png" height="48" alt="Power BI" />
+<img src="excel.png" height="48" alt="Excel" /> <img src="powerbi.png" height="48" alt="Power BI" />
 
 **Ferramentas de Desenvolvimento**
 
